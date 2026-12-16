@@ -1,4 +1,4 @@
-# Grumpy Hippo's blog (last updated on an M4 Mac Mini)
+# Grumpy Hippo's blog (last updated on Dec 16 2026 on an M4 Mac Mini)
 
 Personal site built with [Jekyll](https://jekyllrb.com/) and the [Minima](https://github.com/jekyll/minima) theme, published with [GitHub Pages](https://pages.github.com/).
 
